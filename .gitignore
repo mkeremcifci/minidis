@@ -1,0 +1,11 @@
+.DS_Store
+
+build/
+*.o
+*.d
+bin/
+minidis
+
+.vscode/
+.idea/
+*.swp
